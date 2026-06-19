@@ -5,6 +5,8 @@ import Home from "./pages/Home";
 import Register from "./pages/Register";
 import ProtectedRoute from "./components/ProtectedRoute";
 
+
+
 function App  ()  {
   return (
     <BrowserRouter>
