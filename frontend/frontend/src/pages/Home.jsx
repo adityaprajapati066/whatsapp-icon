@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 
+
 function Home() {
   const [users, setUsers] = useState([]);
   const [selectedUser, setSelectedUser] = useState(null);
@@ -10,6 +11,7 @@ function Home() {
   useEffect(() => {
     fetchUsers();
   }, []);
+
 
   const fetchUsers = async () => {
     try {
@@ -86,9 +88,11 @@ function Home() {
   };
 
   return (
+
     <div className="h-screen flex">
       <div className="w-1/4 bg-green-700 text-white h-screen flex flex-col">
         <div className="p-4">
+
           <h1 className="text-3xl font-bold">WhatsApp</h1>
         </div>
 
@@ -209,3 +213,15 @@ function Home() {
 )}; 
 
 export default Home;
+
+// const users = [
+//   "Aditya",
+//   "ram",
+//   "Ashok"
+// ];
+
+// {
+//   users.map((user) => (
+//     <li key={user}>{user}</li>
+//   ))
+// }

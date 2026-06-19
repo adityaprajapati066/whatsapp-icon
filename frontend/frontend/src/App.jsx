@@ -4,8 +4,8 @@ import Login from "./pages/Login";
 import Home from "./pages/Home";
 import Register from "./pages/Register";
 import ProtectedRoute from "./components/ProtectedRoute";
-
-
+import Message from "./components/Message";
+import ChatBox from "./components/ChatBox";
 
 function App  ()  {
   return (
@@ -23,6 +23,16 @@ function App  ()  {
           </ProtectedRoute>
        }
        />
+       <Route path="/home" element={
+        <ChatBox user="Aman" age={21}>
+          <Home />
+        </ChatBox>
+       }/>
+       <Route path="/home" element={
+        <Message>
+          <Home/>
+        </Message>
+       }/>
       </Routes> 
     </BrowserRouter>
   );
